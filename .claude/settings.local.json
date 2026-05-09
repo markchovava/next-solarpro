@@ -1,7 +1,11 @@
 {
   "permissions": {
     "allow": [
-      "Bash(npm run *)"
+      "Bash(npm run *)",
+      "Bash(python \"C:\\\\Users\\\\Mark Chovava\\\\AppData\\\\Roaming\\\\Claude\\\\local-agent-mode-sessions\\\\skills-plugin\\\\1f2d594e-b5f0-4e46-a13f-cc40990eb4e2\\\\82bad619-63b3-4dd3-ac14-cddb3b2de0cc\\\\skills\\\\docx\\\\scripts\\\\office\\\\unpack.py\" \"C:\\\\Users\\\\Mark Chovava\\\\Documents\\\\Authorship\\\\__THE AGENTIC ECONOMY.docx\" \"C:\\\\Users\\\\Mark Chovava\\\\Documents\\\\Authorship\\\\agentic_unpacked\")",
+      "PowerShell(Get-Command node -ErrorAction SilentlyContinue)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
     ]
   }
 }
