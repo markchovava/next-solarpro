@@ -1,0 +1,85 @@
+import { ServiceInterface } from "../entity/ServiceEntity";
+import { NoImageData } from "./NoData";
+
+export const SolarServicesData: ServiceInterface[] = [
+    {
+        id: 1,
+        name: "Residential Rent-to-Buy",
+        description: "Low upfront cost solar installations with affordable monthly payments, allowing homeowners to own the system outright over time.",
+        image: NoImageData,
+        category: "Residential",
+        href: '#',
+    },
+    {
+        id: 2,
+        name: "Commercial & Industrial (C&I) Systems",
+        description: "Large-scale solar plants for factories, schools, and hospitals designed to reduce operating costs and environmental impact.",
+        image: NoImageData,
+        category: "Industrial",
+        href: '#',
+    },
+    {
+        id: 3,
+        name: "Smart Energy Monitoring",
+        description: "Real-time AI-powered insights into system performance, allowing users to track battery health and energy production via mobile app.",
+        image: NoImageData,
+        category: "Technology",
+        href: '#',
+    },
+    {
+        id: 4,
+        name: "Solar Borehole & Irrigation",
+        description: "Submersible and surface-mounted solar pumping solutions for consistent water supply in agricultural and residential settings.",
+        image: NoImageData,
+        category: "Agriculture",
+        href: '#',
+    },
+    {
+        id: 5,
+        name: "Off-Grid Hybrid Solutions",
+        description: "Stand-alone systems combining solar, high-capacity lithium batteries, and backup generators for 24/7 power independence.",
+        image: NoImageData,
+        category: "Residential",
+        href: '#',
+    },
+    {
+        id: 6,
+        name: "Energy Efficiency Consultation",
+        description: "Professional property assessments to optimize load distribution and recommend tailored hardware to maximize energy savings.",
+        image: NoImageData,
+        category: "Professional Services",
+        href: '#',
+    },
+    {
+        id: 7,
+        name: "LiFePO4 Battery Upgrades",
+        description: "Replacement of older lead-acid batteries with high-performance Lithium Iron Phosphate storage with up to 10-year warranties.",
+        image: NoImageData,
+        category: "Maintenance",
+        href: '#',
+    },
+    {
+        id: 8,
+        name: "Grid-Tied PV Plants",
+        description: "Solar installations designed to sync with ZESA, selling excess power back to the grid or reducing daytime utility consumption.",
+        image: NoImageData,
+        category: "Industrial",
+        href: '#',
+    },
+    {
+        id: 9,
+        name: "EV Charging Station Setup",
+        description: "Specialized infrastructure for electric vehicle charging, powered by dedicated solar arrays for zero-emission transport.",
+        image: NoImageData,
+        category: "Technology",
+        href: '#',
+    },
+    {
+        id: 10,
+        name: "Operations & Maintenance (O&M)",
+        description: "Scheduled panel cleaning, inverter servicing, and balance-of-system (BOS) checks to ensure long-term system durability.",
+        image: NoImageData,
+        category: "Maintenance",
+        href: '#',
+    }
+];

@@ -1,26 +1,38 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+
+.transition__effect {
+  @apply transition-all duration-200 ease-in-out;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.border__primary {
+  @apply border-emerald-700;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.bg__primary {
+  @apply bg-emerald-700;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.text__primary {
+  @apply text-emerald-700;
+}
+
+.container__primary {
+  @apply w-[92%] mx-auto
+}
+
+.package__primary {
+  @apply text-lg;
+}
+
+.package__primary ul {
+  @apply list-disc pl-3 space-y-3;
+}
+
+.section__fade {
+  @apply opacity-0 translate-y-8;
+}
+
+.section__fade.visible {
+  @apply opacity-100 translate-y-0 transition-all duration-700 ease-out;
 }
